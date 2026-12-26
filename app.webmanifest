@@ -1,0 +1,1 @@
+{"name": "Bamako dans la main", "short_name": "Bamako", "start_url": "./", "scope": "./", "display": "fullscreen", "background_color": "#f0c9a0", "theme_color": "#9fd3e0", "icons": [{"src": "icone-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}]}
